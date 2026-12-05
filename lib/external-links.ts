@@ -1,5 +1,5 @@
 export const EXTERNAL_LINKS = {
-  frrostMedia: "https://frrost-media.vercel.app",
+  frrostMedia: "https://www.frrostmedia.com",
   frrostDashboard: "https://frrost-dash-media.vercel.app",
 } as const;
 

@@ -16,7 +16,7 @@ export const LINKS = {
   email: "mailto:adityasahai037@gmail.com",
   whatsapp: "https://wa.me/916207126091",
   tbc: "https://thinkingbeyondclub.vercel.app",
-  frrost: "https://frrost-media.vercel.app",
+  frrost: "https://www.frrostmedia.com",
 } as const;
 
 export const socials = [
